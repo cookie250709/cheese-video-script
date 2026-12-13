@@ -1,4 +1,4 @@
 interface:
   display_name: "Cheese Video Script"
-  short_description: "芝士佳心中文短视频编导，诊断文稿、调整结构，保留作者说话的口气"
+  short_description: "芝士佳心中文视频文稿助手，写科技产品旁白，诊断文稿并调整结构"
   default_prompt: "用 $cheese-video-script 帮我把这期素材改成一版能直接念的中文口播。好句保留，先后顺序和事实帮我核一遍。"
